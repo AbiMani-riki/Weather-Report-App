@@ -1,38 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #536976);
+  min-height: 100vh;
+}
+
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  padding: 20px;
+}
+
+.weather-container {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.weather-container h1 {
+  color: #263b50;
+  margin-bottom: 10px;
+}
+
+.weather-container>p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #2878c8;
+}
+
+.search-box button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2878c8;
   color: white;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+.search-box button:hover {
+  background: #155a9e;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.weather-card {
+  background: #eef8ff;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.weather-card h2 {
+  color: #263b50;
+}
+
+.weather-card img {
+  width: 100px;
+}
+
+.weather-card h1 {
+  font-size: 45px;
+  color: #2878c8;
+}
+
+.weather-card h3 {
+  text-transform: capitalize;
+  margin: 10px 0 20px;
+}
+
+.weather-card p {
+  margin: 12px 0;
+  color: #444;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .weather-container {
+    padding: 20px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
   }
 }
